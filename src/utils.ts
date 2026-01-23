@@ -1,4 +1,4 @@
-// Utility functions - no documentation in this repo
+// Utility functions
 
 export function formatDate(date: Date): string {
   return date.toISOString()

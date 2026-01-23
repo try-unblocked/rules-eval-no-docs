@@ -1,5 +1,5 @@
 {
-  "name": "rules-eval-no-docs",
+  "name": "math-utilities",
   "version": "1.0.0",
-  "description": "Test repository for repo rules evaluation - no documentation (baseline)"
+  "description": "A collection of math and utility functions"
 }

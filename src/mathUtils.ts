@@ -1,4 +1,4 @@
-// Math utilities - no rules to violate, just normal code
+// Math utilities
 
 export function add(a: number, b: number): number {
   return a + b
